@@ -81,7 +81,7 @@ Counter-App/
 
 ## 👩‍💻 Author
 
-**Your Name Here**
+**THANVARSHA S**
 
 ---
 
